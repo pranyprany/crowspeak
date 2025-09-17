@@ -1,0 +1,3 @@
+[console_scripts]
+crowspeak = crowspeak.ui:main
+crowspeak-log = crowspeak.research_logger:main

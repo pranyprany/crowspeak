@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "crowspeak"
+version = "1.0.0"
+description = "Realtime crow-call interpretation HUD"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "numpy",
+    "scipy",
+    "sounddevice",
+    "soundfile",
+    "click",
+    # "onnxruntime",       # optional, enable when you add an ONNX model
+    # "birdnetlib",        # optional, for BirdNET-backed detector
+]
+
+[project.scripts]
+crowspeak = "crowspeak.ui:main"
+crowspeak-log = "crowspeak.research_logger:main"
